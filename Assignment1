@@ -2,24 +2,24 @@ import java.util.Scanner ;
 class Assignments {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in) ; 
-        int n = sc.nextInt();
+        /*int n = sc.nextInt();
         for (int i=1;i<=n;i++) {
             if (i%2==0) {
                 System.out.println(i + " -> Even");
             } else {
                 System.out.println(i + " -> Odd");
             }
-        }
+        }*/
 
-        int n = sc.nextInt();
+        /*int n = sc.nextInt();
         for (int i=1;i<=n; i++) {
             System.out.println("Table of "+ i);
             for (int a=1;a<=10;a++) {
                 System.out.println(i + " X " + a + " = " + i*a);
             }
-        }
+        }*/
 
-        int start=sc.nextInt();
+        /*int start=sc.nextInt();
         int end=sc.nextInt();
         for (int i=start;i<=end;i++) {
             if (i<=1) {
@@ -35,10 +35,10 @@ class Assignments {
             if (isprime) {
                 System.out.println(i);
             }
-        }
+        }*/
 
 
-        boolean notfound= true;
+        /*boolean notfound= true;
         for (int i=1;i<=5;i++) {
             int x = sc.nextInt();
             if (x==27) {
@@ -55,9 +55,9 @@ class Assignments {
         
         if (notfound==true) {
             System.out.println("Better Luck Next Time");
-        }
+        }*/
 
-        int start = sc.nextInt();
+        /*int start = sc.nextInt();
         int end = sc.nextInt();
         
         for (int i=start;i<=end;i++) {
@@ -80,11 +80,6 @@ class Assignments {
             if (digitsum==i) {
                 System.out.println(i);
             }
-        }
-
-
-        
-
-
+        }*/
     }
 }
