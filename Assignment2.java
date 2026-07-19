@@ -1,5 +1,5 @@
 public class Assignment2 {
-
+    
     int itemId;
     String itemName;
     double price;
